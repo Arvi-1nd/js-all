@@ -1,0 +1,23 @@
+body {
+    margin: 6rem 7rem;
+    padding: 5rem 4rem;
+    background-color: burlywood;
+}
+
+button {
+    background-color: rgb(155, 144, 167);
+    color: white;
+    height: 100px;
+    width: 140px;
+    font-size: larger;
+    border: none;
+    border-radius: 50px;
+}
+
+
+p {
+    color: darkblue;
+    font-size: medium;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}

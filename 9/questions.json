@@ -1,0 +1,104 @@
+{
+    "questions": [
+        {
+            "question": "What is the difference between a list and a tuple in Python?",
+            "options": [
+                "Lists are mutable, tuples are immutable",
+                "Both are mutable",
+                "Both are immutable",
+                "Tuples are faster than lists"
+            ],
+            "answer": "Lists are mutable, tuples are immutable"
+        },
+        {
+            "question": "Which keyword is used to define a function in Python?",
+            "options": [
+                "func",
+                "def",
+                "function",
+                "lambda"
+            ],
+            "answer": "def"
+        },
+        {
+            "question": "What will be the output of: print(type({}))?",
+            "options": [
+                "dict",
+                "set",
+                "list",
+                "tuple"
+            ],
+            "answer": "dict"
+        },
+        {
+            "question": "Which of the following is NOT a valid Python data type?",
+            "options": [
+                "list",
+                "set",
+                "array",
+                "dictionary"
+            ],
+            "answer": "array"
+        },
+        {
+            "question": "What does the 'len()' function do?",
+            "options": [
+                "Returns number of characters",
+                "Returns number of items in an object",
+                "Returns memory size of an object",
+                "Returns type of object"
+            ],
+            "answer": "Returns number of items in an object"
+        },
+        {
+            "question": "Which operator is used for floor division in Python?",
+            "options": [
+                "/",
+                "//",
+                "%",
+                "**"
+            ],
+            "answer": "//"
+        },
+        {
+            "question": "What is the output of: bool('False')?",
+            "options": [
+                "True",
+                "False",
+                "None",
+                "Error"
+            ],
+            "answer": "True"
+        },
+        {
+            "question": "Which module in Python is used for regular expressions?",
+            "options": [
+                "regex",
+                "pyregex",
+                "re",
+                "string"
+            ],
+            "answer": "re"
+        },
+        {
+            "question": "What is the correct way to open a file for writing in Python?",
+            "options": [
+                "open('file.txt', 'w')",
+                "open('file.txt', 'r')",
+                "open('file.txt')",
+                "open('file.txt', 'rw')"
+            ],
+            "answer": "open('file.txt', 'w')"
+        },
+        {
+            "question": "Which built-in function is used to sort a list in Python?",
+            "options": [
+                "sorted()",
+                "sort()",
+                "order()",
+                "arrange()"
+            ],
+            "answer": "sorted()"
+        }
+    ]
+}

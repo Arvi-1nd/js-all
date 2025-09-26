@@ -1,0 +1,47 @@
+body{
+    background-color:burlywood ;
+}
+
+
+
+button{
+    width: 140px;
+    height: 90px;
+    border-radius: 50px;
+}
+
+h1{
+   padding-left: 37rem;
+   font-size: 45px;
+   color:darkred
+}
+
+h3{
+    font-size: 50px;
+    padding-left: 32rem;
+    color: blueviolet;
+}
+
+#start{
+    background-color: green;
+    color: aliceblue;
+    border: none;
+    margin-left: 23rem;
+    font-size: 20px;
+}
+
+#stop{
+    background-color: red;
+    color: aliceblue;
+    border: none;
+    margin-left: 4rem;
+    font-size: 20px;
+}
+
+#reset{
+    background-color: orange;
+    color: aliceblue;
+    border: none;
+    margin-left: 4rem;
+    font-size: 20px;
+}
